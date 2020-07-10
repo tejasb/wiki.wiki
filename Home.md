@@ -1,10 +1,13 @@
 API Dictionary for the Forgiveness Portal API
 
 Document Status: DRAFT
+
 This document gives overview for the API’s that are exposed by the forgiveness portal.
 
-Pre-requisites:
-Authorization: All the API’s require Authorization parameters that are needed to be passed in each of the API request. The below note specifies the details regarding the same
+_Pre-requisites:_
+
+Authorization: 
+All the API’s require Authorization parameters that are needed to be passed in each of the API request. The below note specifies the details regarding the same
 
 **For clients to authenticate, the token key should be included in the Authorization HTTP header. The key should be prefixed by the string literal 'Token', with white space separating the two strings. For example: Authorization: Token 9944b09199c62bcf9418ad846dd0e4bbdfc6ee4b**
 **Your system administrator can provide a token for you.**
@@ -18,7 +21,21 @@ Environment: All the forgiveness API’s are exposed in the Sandbox and Producti
 | Sandbox       | [https://sandbox.ussbaforgiveness.com/](https://sandbox.ussbaforgiveness.com/)  |
 | Production    | [https://app.ussbaforgiveness.com/](https://app.ussbaforgiveness.com/)          |
 
-> Get Document Types
+# 1. Get Document Types
+====
+
 The API is used to get the list of available document types in the SBA loan portal
+
+## Request type: HTTPS
+
+### API Endpoint:
+> GET /api/ppp_loan_document_types/
+
+Get Document Types Request
+`json // No Body`
+
+
+
+
 
 
