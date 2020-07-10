@@ -1,4 +1,5 @@
 API Dictionary for the Forgiveness Portal API
+
 Document Status: DRAFT
 This document gives overview for the API’s that are exposed by the forgiveness portal.
 
@@ -17,5 +18,7 @@ Environment: All the forgiveness API’s are exposed in the Sandbox and Producti
 | Sandbox       | [https://sandbox.ussbaforgiveness.com/](https://sandbox.ussbaforgiveness.com/)  |
 | Production    | [https://app.ussbaforgiveness.com/](https://app.ussbaforgiveness.com/)          |
 
+> Get Document Types
+The API is used to get the list of available document types in the SBA loan portal
 
 
